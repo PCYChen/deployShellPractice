@@ -1,0 +1,12 @@
+# Deploy/run artifacts
+.deploy-work/
+deploy.log
+app.pid
+app.log
+servers/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
